@@ -37,3 +37,12 @@ Status
 
 • Digital base map, 5.0 m contours, and 2.5 m form lines prepared.
 • Bare-ground fieldwork planned for the spring.
+
+Tools and References
+
+I use QGIS for preprocessing elevation data (DTM merging, contour extraction, filtering, simplification, and smoothing) before moving to OpenOrienteering Mapper for drafting and ISOM symbolization, since dedicated orienteering map editors are built for cartographic symbols rather than raw raster processing.
+• hoydedata.no — source for Digital Terrain Model (DTM) elevation tiles
+• QGIS — GIS preprocessing of DTM data and contour export
+• OpenOrienteering Mapper — orienteering map drafting and ISOM symbolization
+• Norwegian Orienteering Federation – Mapping — national guidance on orienteering mapping and elevation data in Norway
+• OMap Wiki – Beginner's Guide — community overview of LiDAR preprocessing tools and OpenOrienteering Mapper
